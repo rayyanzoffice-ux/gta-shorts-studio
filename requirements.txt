@@ -1,0 +1,5 @@
+requests>=2.31
+Pillow>=10
+yt-dlp>=2025.1
+google-api-python-client>=2.100
+google-auth-oauthlib>=1.2
